@@ -14,9 +14,9 @@ classifiers = [
 ]
 dependencies = [
     "cosl==1.12.1",
-    "ops==3.10.0",
+    "ops==3.10.1",
     "charmhelpers>=1.2.1",
-    "charmlibs-apt==1.0.0.post1",
+    "charmlibs-apt==1.0.2",
     "jinja2",
     "pydantic[email]>=2.12.5",
     "cryptography>=46.0.6",
