@@ -14,9 +14,9 @@ classifiers = [
 ]
 dependencies = [
     "cosl==1.12.1",
-    "ops==3.10.0",
+    "ops==3.11.0",
     "charmhelpers>=1.2.1",
-    "charmlibs-apt==1.0.0.post1",
+    "charmlibs-apt==1.0.2",
     "jinja2",
     "pydantic[email]>=2.12.5",
     "cryptography>=46.0.6",
@@ -28,7 +28,7 @@ dependencies = [
 fmt = ["ruff"]
 lint = [
   "codespell",
-  "jubilant==1.15.0",
+  "jubilant==1.16.0",
   "mypy",
   "pep8-naming",
   "pytest",
@@ -52,7 +52,7 @@ coverage-report = [
 integration = [
   "allure-pytest>=2.8.18",
   "allure-pytest-collection-report @ git+https://github.com/canonical/data-platform-workflows@v24.0.0#subdirectory=python/pytest_plugins/allure_pytest_collection_report",
-  "jubilant==1.15.0",
+  "jubilant==1.16.0",
   "opcli",
   "pytest",
   "requests",
